@@ -160,149 +160,41 @@ Fitting the model and calculating the scores:
 
 I observe an increase in the score as we are eliminating the data that are less correlated to the target variable.
 
-**Program 5:**
+## **Common steps for Question 5 and Question 6**
 
-_Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features_
+* Read the data from dataset
+* Perform EDA (Cleaning the data)
+* Split the data into training and test data
+* fit the model on training data
+* Predict the response on test data
+* Evaluate the performance of the Model
 
-_a. Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...)_
+## **Question 5:**
+**Dataset Choosen**: Cancer
+* Perform exploratory data analysis on the data set
+![5_1](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_5_1.PNG)
 
-_b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives better result._
+* Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set 
+![5_2](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_5_2.PNG)
 
-**Dataset:** Car Evaluation Data Set from UC Irvine Machine Learning Repository
+* Better Result : **Naive Baye's**
 
-**Dataset Link:** [http://archive.ics.uci.edu/ml/datasets/Car+Evaluation ](http://archive.ics.uci.edu/ml/datasets/Car+Evaluation )
+## **Question 6:**
+**Dataset Choosen**: Iris
+*  Apply K-means on the dataset
+*  Visualize the clusters using matplotlib or seaborn
+![Kmean](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_1.PNG)
 
-**Features:** 
- 
-> buying    -  v-high, high, med, low
+![Kmeans](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_3.PNG)
 
-> maint     -  v-high, high, med, low
+*  Report which K is the best using the elbow method
+![Elbow](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_2.PNG)
+**Best K : 3**
 
-> doors     -  2, 3, 4, 5-more
+*  Standardization(PCA)
+![standard](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_4.PNG)
 
-> persons   -  2, 4, more
-
-> lug_boot  -   small, med, big
-
-> safety    -   low, med, high
-
-**Target variable:**
-
-> class values - unacc, acc, good, vgood
-
-**Python code:**
-
-**Importing required libraries**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code1.PNG)
-
-**Output:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output7.PNG)
-
-**Label encoder:**
-
-So, there is non-null value in the dataset need to be handle.
-
-* encoding the categorical features There is all object type data in dataset, even for doors and person, which are already numbers in dataset.
-* So, I transform them into numeric features. 
-* Based on the dataset features, I assign the number to them like:
-number 0,1,2,3 to low, med, high, v-high in feature buying 
-number 0,1,2,3 to low, med, high, v-high in feature maint 
-number 6 to 5-more in feature doors 
-number 6 to more in feature persons 
-number 0,1,2 to small, med, big in feature lug_boot 
-number 0,1,2 to low, med, high in feature safety 
-And target
-number 0,1,2,3 to unacc, acc, good, vgood in feature class value 
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code2.PNG)
-
-**Correlation:**
-
-* removing the features not correlated to the target class
-* In this part, I calculated the correlation betweem each feature and target.(numeric data)
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code3.PNG)
-
-**Output plots of correlating features:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output2.PNG)
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output3.PNG)
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output4.PNG)
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output5.PNG)
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output6.PNG)
-
-**Creating features and target variable:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code4.PNG)
-
-**Gaussian NB Model:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code5.PNG)
-
-**SVM Model:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code6.PNG)
-
-**KNN Model**:
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code7.PNG)
-
-**Output scores of all the models:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output8.PNG)
-
-From the result, we can see that the SVM model is the best with highest accuracy for both training dataset and testing dataset!
-
-**Program 6:**
-
-_Choose any dataset of your choice. Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn._
-
-_a. Report which K is the best using the elbow method._
-
-_b. Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)_
-
-**Python code:**
-
-**Importing libraries:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code1.PNG)
-
-**Checking nulls:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code2.PNG)
-
-**Output:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output3.PNG)
-
-**Creating features and target:**
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code3.PNG)
-
-**Elbow Method:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code4.PNG)
-
-**Output:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output1.PNG)
-
-**Performing PCA:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code6.PNG)
-
-**Output of clustering:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output2.PNG)
-
-**Before PCA result:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output4.PNG)
-
-**After PCA score and result:**
-
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output5.PNG)
+*  Evaluate with silhouette score 
+![Silhoutte](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_5.PNG)
 
 
