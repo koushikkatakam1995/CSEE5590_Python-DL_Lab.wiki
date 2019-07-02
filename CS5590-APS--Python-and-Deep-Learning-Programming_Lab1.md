@@ -1,3 +1,11 @@
+## **Common steps for Question 5 and Question 6**
+
+* Read the data from dataset
+* Perform EDA (Cleaning the data)
+* Split the data into training and test data
+* fit the model on training data
+* Predict the performance of Model on test data
+
 ## **Question 5:**
 **Dataset Choosen**: Cancer
 * Perform exploratory data analysis on the data set
