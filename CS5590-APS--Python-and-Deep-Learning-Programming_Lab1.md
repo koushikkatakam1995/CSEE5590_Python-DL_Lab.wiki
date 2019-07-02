@@ -4,7 +4,8 @@
 * Perform EDA (Cleaning the data)
 * Split the data into training and test data
 * fit the model on training data
-* Predict the performance of Model on test data
+* Predict the response on test data
+* Evaluate the performance of the Model
 
 ## **Question 5:**
 **Dataset Choosen**: Cancer
