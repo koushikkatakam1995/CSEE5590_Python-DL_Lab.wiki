@@ -5,3 +5,23 @@
 
 * Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set 
 ![5_2](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_5_2.PNG)
+
+* Better Result : **Naive Baye's**
+
+## **Question 6:**
+**Dataset Choosen**: Iris
+*  Apply K-means on the dataset
+*  Visualize the clusters using matplotlib or seaborn
+![Kmean](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_1.PNG)
+
+![Kmeans](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_3.PNG)
+
+*  Report which K is the best using the elbow method
+![Elbow](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_2.PNG)
+**Best K : 3**
+
+*  Standardization(PCA)
+![standard](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_4.PNG)
+
+*  Evaluate with silhouette score 
+![Silhoutte](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab1/Documentaion/Program_6_5.PNG)
