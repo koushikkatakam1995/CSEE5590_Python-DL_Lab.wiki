@@ -10,7 +10,7 @@ _Class ID: 11_
 
 **Objective:**
 
-The main objective of this lab assignment is to get the understanding of python and some concepts of machine learning algorithms i.e., classification algorithms like SVM, Naive Bayes, K-Nearest Neighbors, Regression algorithms like multiple linear regression, Clustering techniques like KMeans Clustering, along with their corresponding metrics. 
+The main objective of this lab assignment is to get the understanding of python and introduction to  machine learning algorithms in both supervised and unsupervised techniques.
 
 **Technologies/IDE's used:**
 
