@@ -40,9 +40,9 @@ d. Change three hyperparameter and report how the accuracy changes
 ![Summary](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Summary.PNG)
 
 ## Common work flow across all the Programs
-**1. Import the required Libraries
-1. Read the dataset
-1. Dataset Preprocessing
-1. Model Creation
-1. Model Execution
-1. Model Evaluation**
+**1. Import the required Libraries**
+**1. Read the dataset**
+**1. Dataset Preprocessing**
+**1. Model Creation**
+**1. Model Execution**
+**1. Model Evaluation**
