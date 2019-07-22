@@ -55,42 +55,59 @@ d. Change three hyperparameter and report how the accuracy changes
 ## Program-1 
 
 **1. Import the required Libraries**
+![11](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code1_1.PNG)
 
 **2. Read the dataset**
+![12](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code1_2.PNG)
 
 **3. Dataset Preprocessing**
+![13](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code1_3.PNG)
 
 **4. Model Creation**
+![14](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code1_4.PNG)
 
 **5. Model Execution**
+![15](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code1_5.PNG)
 
 **6. Model Evaluation**
+![16](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code1_6.PNG)
 
 ## Program 2
 
 **1. Import the required Libraries**
+![21](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_!.PNG)
 
 **2. Read the dataset**
+![22](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_2.PNG)
 
 **3. Dataset Preprocessing**
+![23](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_3.PNG)
 
 **4. Model Creation**
+![24](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_4.PNG)
 
 **5. Model Execution**
+![25](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_5.PNG)
 
 **6. Model Evaluation**
+![26](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_6.PNG)
 
 ## Program 3
 
 **1. Import the required Libraries**
+![31](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code3_!.PNG)
 
 **2. Read the dataset**
+![32](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code3_2.PNG)
 
 **3. Dataset Preprocessing**
+![33](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code3_3.PNG)
 
 **4. Model Creation**
+![34](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code3_4.PNG)
 
 **5. Model Execution**
+![35](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code3_5.PNG)
 
 
 ## Program 4
