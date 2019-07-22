@@ -41,8 +41,13 @@ d. Change three hyperparameter and report how the accuracy changes
 
 ## Common work flow across all the Programs
 **1. Import the required Libraries**
-**1. Read the dataset**
-**1. Dataset Preprocessing**
-**1. Model Creation**
-**1. Model Execution**
-**1. Model Evaluation**
+
+**2. Read the dataset**
+
+**3. Dataset Preprocessing**
+
+**4. Model Creation**
+
+**5. Model Execution**
+
+**6. Model Evaluation**
