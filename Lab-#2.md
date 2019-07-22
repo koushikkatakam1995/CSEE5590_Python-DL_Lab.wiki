@@ -72,6 +72,8 @@ d. Change three hyperparameter and report how the accuracy changes
 **6. Model Evaluation**
 ![16](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code1_6.PNG)
 
+**Outputs**
+
 ## Program 2
 
 **1. Import the required Libraries**
@@ -92,6 +94,8 @@ d. Change three hyperparameter and report how the accuracy changes
 **6. Model Evaluation**
 ![26](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_6.PNG)
 
+**Outputs**
+
 ## Program 3
 
 **1. Import the required Libraries**
@@ -109,6 +113,7 @@ d. Change three hyperparameter and report how the accuracy changes
 **5. Model Execution**
 ![35](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code3_5.PNG)
 
+**Outputs**
 
 ## Program 4
 
@@ -124,6 +129,8 @@ d. Change three hyperparameter and report how the accuracy changes
 
 **6. Model Evaluation**
 
+**Outputs**
+
 ## Program 6
 
 **1. Import the required Libraries**
@@ -137,3 +144,5 @@ d. Change three hyperparameter and report how the accuracy changes
 **5. Model Execution**
 
 **6. Model Evaluation**
+
+**Outputs**
