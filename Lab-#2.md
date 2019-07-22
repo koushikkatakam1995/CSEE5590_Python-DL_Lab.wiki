@@ -51,3 +51,72 @@ d. Change three hyperparameter and report how the accuracy changes
 **5. Model Execution**
 
 **6. Model Evaluation**
+
+## Program-1 
+
+**1. Import the required Libraries**
+
+**2. Read the dataset**
+
+**3. Dataset Preprocessing**
+
+**4. Model Creation**
+
+**5. Model Execution**
+
+**6. Model Evaluation**
+
+## Program 2
+
+**1. Import the required Libraries**
+
+**2. Read the dataset**
+
+**3. Dataset Preprocessing**
+
+**4. Model Creation**
+
+**5. Model Execution**
+
+**6. Model Evaluation**
+
+## Program 3
+
+**1. Import the required Libraries**
+
+**2. Read the dataset**
+
+**3. Dataset Preprocessing**
+
+**4. Model Creation**
+
+**5. Model Execution**
+
+
+## Program 4
+
+**1. Import the required Libraries**
+
+**2. Read the dataset**
+
+**3. Dataset Preprocessing**
+
+**4. Model Creation**
+
+**5. Model Execution**
+
+**6. Model Evaluation**
+
+## Program 6
+
+**1. Import the required Libraries**
+
+**2. Read the dataset**
+
+**3. Dataset Preprocessing**
+
+**4. Model Creation**
+
+**5. Model Execution**
+
+**6. Model Evaluation**
