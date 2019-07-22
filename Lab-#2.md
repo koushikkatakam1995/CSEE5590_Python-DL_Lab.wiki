@@ -100,10 +100,10 @@ d. Change three hyperparameter and report how the accuracy changes
 ![23](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_3.PNG)
 
 **4. Model Creation**
-![24](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_4.PNG)
+![24](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/code2_4.PNG)
 
 **5. Model Execution**
-![25](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_5.PNG)
+![25](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/code2_5.PNG)
 
 **6. Model Evaluation**
 ![26](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code2_6.PNG)
