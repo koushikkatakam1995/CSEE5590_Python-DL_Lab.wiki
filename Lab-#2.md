@@ -74,6 +74,20 @@ d. Change three hyperparameter and report how the accuracy changes
 
 **Outputs**
 
+### With Initial Hyper Parameters
+![O1](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out1_1.PNG)
+
+![O2](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out1_2.PNG)
+
+![O3](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out1_3.PNG)
+
+### With Change in Hyper Parameters
+![O5](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out1_5.PNG)
+
+![O6](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out1_6.PNG)
+
+![O4](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out1_4.PNG)
+
 ## Program 2
 
 **1. Import the required Libraries**
@@ -96,6 +110,20 @@ d. Change three hyperparameter and report how the accuracy changes
 
 **Outputs**
 
+### With Initial Hyper Parameters
+![O7](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out2_!.PNG)
+
+![O8](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out2_2.PNG)
+
+![O9](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out2_3.PNG)
+
+### With Change in Hyper Parameters
+![O10](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out2_5.PNG)
+
+![O11](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out2_6.PNG)
+
+![O12](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out2_4.PNG)
+
 ## Program 3
 
 **1. Import the required Libraries**
@@ -114,6 +142,9 @@ d. Change three hyperparameter and report how the accuracy changes
 ![35](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code3_5.PNG)
 
 **Outputs**
+![O13](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out3_!.PNG)
+
+![O14](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out3_2.PNG)
 
 ## Program 4
 
