@@ -111,7 +111,8 @@ d. Change three hyperparameter and report how the accuracy changes
 **Outputs**
 
 ### With Initial Hyper Parameters
-![O7](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out2_!.PNG)
+
+![O7](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out2_1.PNG)
 
 ![O8](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out2_2.PNG)
 
