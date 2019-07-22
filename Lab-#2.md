@@ -10,15 +10,19 @@ Class ID: 11
 
 **The main objective of this lab assignment is to get the understanding of python and introduction to machine learning algorithms in both supervised and unsupervised techniques.**
 
-1. Implement the LinearRegressionwith anydata set of your choice (except the datasets being discussed in the classor source code)
+1. Implement the Linear Regression with anydata set of your choice (except the datasets being discussed in the classor source code)
 a. Show the graph in TensorBoard
-b. Plot the lossand then change the below parameter and report your view how the resultchangesin each casea.learning rateb.batch size
-c.optimizerd.activation function
+b. Plot the loss and then change the below parameter and report your view how the result changes in each case
+a.learning rate
+b.batch size
+c.optimizer
+d.activation function
 
-2. Implement *Logistic Regression with any data set of your choice.
-a. Show the graphin TensorBoard
-b. Show the Loss in TensorBoardc. use score=model.evaluate(x_text,y_test)and then print(‘test accuracy’, score[1])to print the accuracy
-c. Change three hyperparameter and report how the accuracy changes
+2. Implement Logistic Regression with any data set of your choice.
+a. Show the graph in TensorBoard
+b. Show the Loss in TensorBoard
+c. use score=model.evaluate(x_text,y_test)and then print(‘test accuracy’, score[1])to print the accuracy
+d. Change three hyperparameter and report how the accuracy changes
 
 3. Implement the text classification with CNN model on Spam text classification dataset or Reuters dataset.
 4. Implement the text classification with LSTM modelon Spam text classification dataset or Reuters dataset.
@@ -36,11 +40,9 @@ c. Change three hyperparameter and report how the accuracy changes
 ![Summary](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Summary.PNG)
 
 ## Common work flow across all the Programs
-**
-1. Import the required Libraries
+**1. Import the required Libraries
 1. Read the dataset
 1. Dataset Preprocessing
 1. Model Creation
 1. Model Execution
-1. Model Evaluation
-**
+1. Model Evaluation**
