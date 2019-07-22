@@ -151,17 +151,36 @@ d. Change three hyperparameter and report how the accuracy changes
 
 **1. Import the required Libraries**
 
+![31](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code3_!.PNG)
+
 **2. Read the dataset**
+
+![32](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Code3_2.PNG)
 
 **3. Dataset Preprocessing**
 
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program3_code1.JPG)
+
 **4. Model Creation**
+
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program4_code.JPG)
 
 **5. Model Execution**
 
-**6. Model Evaluation**
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program3_code3.JPG)
+
+
+
 
 **Outputs**
+
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Out3_!.PNG)
+
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program4_output.JPG)
+
+## Program 5 
+
+While comparing the text classification for both CNN and RNN, CNN has given us slightly the good results. The reason may be configured as RNN works for long sequences because of having a good memory whereas the CNN works fine for the short sequences. As the given dataset have short sequences probably less than 500 number for each sentence so, that would be the reason for CNN to be performed best. 
 
 ## Program 6
 
@@ -173,8 +192,13 @@ d. Change three hyperparameter and report how the accuracy changes
 
 **4. Model Creation**
 
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program6_code1.JPG)
+
 **5. Model Execution**
+
 
 **6. Model Evaluation**
 
 **Outputs**
+
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program6_output.JPG)
