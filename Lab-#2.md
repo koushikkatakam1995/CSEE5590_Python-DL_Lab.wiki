@@ -186,9 +186,15 @@ While comparing the text classification for both CNN and RNN, CNN has given us s
 
 **1. Import the required Libraries**
 
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program6_output1.JPG)
+
 **2. Read the dataset**
 
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program6_output2.JPG)
+
 **3. Dataset Preprocessing**
+
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program6_output3.JPG)
 
 **4. Model Creation**
 
