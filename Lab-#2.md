@@ -205,6 +205,8 @@ While comparing the text classification for both CNN and RNN, CNN has given us s
 
 **6. Model Evaluation**
 
+![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program6_output4.JPG)
+
 **Outputs**
 
 ![](https://github.com/koushikkatakam1995/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program6_output.JPG)
